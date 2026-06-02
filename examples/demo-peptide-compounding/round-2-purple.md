@@ -1,7 +1,7 @@
 # Wargame Round 2: Purple Reconciliation
 
 Date: 2026-06-02
-Target: AsteriaRx fictional launch plan.
+Target: DemoPeptideCo fictional launch plan.
 
 ## Reconciliation Table
 

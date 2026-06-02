@@ -7,6 +7,12 @@ Target: <target>
 
 Round 1 blue inventory: <N> preventive, <N> detective, <N> corrective, <N> compensating, <N> cultural/doctrinal controls.
 
+## Independence Declaration
+
+- [VERIFIED] Blue inventory completed before reading Round 1 red findings: <yes/no>.
+- [GAP] If no, explain contamination risk and downgrade confidence: <explanation>.
+- [OBS] Source surfaces reviewed independently: <files / systems / logs>.
+
 ## Existing Controls Inventory
 
 ### Preventive Controls

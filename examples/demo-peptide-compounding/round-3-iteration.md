@@ -1,7 +1,7 @@
 # Wargame Round 3: Residual Iteration
 
 Date: 2026-06-02
-Target: AsteriaRx fictional launch plan.
+Target: DemoPeptideCo fictional launch plan.
 
 ## Iterated Residuals
 
@@ -13,7 +13,7 @@ Target: AsteriaRx fictional launch plan.
 
 ### P2: Research peptide supplier
 
-- Red next bypass: [INF] Clinic affiliate buys research peptides independently and markets them as "not part of AsteriaRx."
+- Red next bypass: [INF] Clinic affiliate buys research peptides independently and markets them as "not part of DemoPeptideCo."
 - Blue next defense: [INF] Affiliate contract must ban research peptide human-use marketing, require pre-approved copy, and provide audit/takedown rights.
 - Residual: needs mitigation.
 

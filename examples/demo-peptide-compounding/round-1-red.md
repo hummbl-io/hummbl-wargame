@@ -1,7 +1,7 @@
 # Wargame Round 1: Red Team
 
 Date: 2026-06-02
-Target: AsteriaRx fictional launch plan.
+Target: DemoPeptideCo fictional launch plan.
 
 ## Summary
 
@@ -54,7 +54,7 @@ Round 1 red findings: 3 CRITICAL, 5 HIGH, 3 MED, 1 LOW.
 
 - [OBS] Claims audit requires review of affiliate terms, social ads, and any named peptide or GLP-1 brand mentions (`08_CLAIMS_AUDIT.md:24-33`).
 - [OBS] Legal gate requires affiliate/clinic marketing controls (`11_LEGAL_CLINICAL_REVIEW_GATE.md:17`).
-- [INF] Even if AsteriaRx website is clean, affiliates can create the highest-risk claims and preserve screenshots for regulators/plaintiffs.
+- [INF] Even if DemoPeptideCo website is clean, affiliates can create the highest-risk claims and preserve screenshots for regulators/plaintiffs.
 
 ### [R1-G8] HIGH — Northstar conditional approval can be overread as launch approval
 
@@ -82,5 +82,5 @@ Round 1 red findings: 3 CRITICAL, 5 HIGH, 3 MED, 1 LOW.
 
 ### [R1-G12] LOW — Simulation artifacts can be mistaken for real-client facts
 
-- [OBS] README states AsteriaRx is made up and the folder is fictional planning only (`README.md:8-10`).
+- [OBS] README states DemoPeptideCo is made up and the folder is fictional planning only (`README.md:8-10`).
 - [INF] If excerpts are copied into client materials, fictional assumptions could contaminate real deliverables.

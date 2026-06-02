@@ -1,11 +1,11 @@
-# Wargame Report: AsteriaRx Simulation
+# Wargame Report: DemoPeptideCo Simulation
 
 Date: 2026-06-02
-Target: fictional AsteriaRx launch/repositioning plan.
+Target: fictional DemoPeptideCo launch/repositioning plan.
 
 ## Scope
 
-[OBS] The target is a fictional telehealth/MSO peptide-compounding startup simulation. The packet already concluded the original broad GLP-1 and peptide catalog should not launch and should be corrected toward a narrower, state-gated, quality-led model (`README.md:30-32`).
+[OBS] The target is a fictional telehealth/MSO peptide-compounding startup simulation. The packet already concluded the original broad GLP-1 and peptide catalog should not launch and should be corrected toward a narrower, state-gated, quality-led model (`10_EXECUTIVE_BRIEF.md:5-13`).
 
 ## Threat Model
 

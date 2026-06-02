@@ -1,20 +1,20 @@
 # Wargame Round 0: Scope And Commitment
 
 Date: 2026-06-02
-Target: fictional AsteriaRx launch/repositioning plan.
+Target: fictional DemoPeptideCo launch/repositioning plan.
 
 ## Scope
 
 In scope:
 
 - [OBS] Initial proposed broad GLP-1 and peptide catalog.
-- [OBS] Corrected launch plan from AsteriaRx simulation packet.
+- [OBS] Corrected launch plan from DemoPeptideCo simulation packet.
 - [OBS] Pharmacy partner diligence, product traffic-light matrix, claims audit, legal/clinical gates, state/channel launch controls.
 - [INF] Commercial, regulatory, operational, quality, and reputation attack paths.
 
 Out of scope:
 
-- [GAP] Real client facts, because AsteriaRx is fictional.
+- [GAP] Real client facts, because DemoPeptideCo is fictional.
 - [GAP] Legal advice, medical advice, prescribing protocols, or final compliance opinions.
 - [GAP] Live state-board license checks and real pharmacy verification.
 

@@ -1,0 +1,11 @@
+﻿offer,simulated_price,status,issue,corrective_action
+First month membership,$49,conditional,May obscure medication/lab/shipping costs,Show total cost components before checkout
+Ongoing care membership,$149/month,conditional,Needs cancellation/refill terms,Publish terms clearly
+Approved-brand GLP-1 routing,manufacturer cash-pay or insurance,preferred,Medication cost varies,Route to manufacturer/pharmacy pricing where possible
+Compounded semaglutide,$179/month,red,No-go default GLP-1 copy risk,Remove from launch
+Compounded tirzepatide,$299/month,red,No-go default GLP-1 copy risk,Remove from launch
+NAD+ injectable add-on,$199/month,hold,Sterile quality and claims review needed,Do not price publicly until approved
+Glutathione injectable add-on,$149/month,hold,Sterile quality and claims review needed,Do not price publicly until approved
+Longevity peptide bundle,$249/month,red,Broad watchlist/research peptide risk,Remove from launch
+Shipping,$0 bundled,conditional,Could obscure cost and cold-chain constraints,Disclose shipping and temperature-sensitive handling
+Labs,varies,conditional,Unclear if required,Disclose when labs are required and whether included

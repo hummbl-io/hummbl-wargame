@@ -48,6 +48,13 @@ Round 3 Iteration:
 
 Grade: **<A/B/C/F>**
 
+Criteria:
+
+- A: zero CRITICAL/HIGH residuals; all accepted residuals have explicit authority, rationale, and decision evidence.
+- B: zero CRITICAL residuals; no more than two HIGH residuals, each with mitigation plan or explicit acceptance evidence.
+- C: one CRITICAL residual or more than two HIGH residuals; hardening required before ship.
+- F: multiple CRITICAL residuals or systemic control failure.
+
 Rationale:
 
 - [OBS] <direct evidence>
@@ -59,12 +66,14 @@ Rationale:
 
 - Evidence: [OBS] <evidence>
 - Residual: [INF] <residual>
-- Mitigation: <required control>
+- Mitigation: [INF] <required control>
 
 ## High Residuals
 
 1. [INF] <residual>
-   - Mitigation: <control>
+   - Mitigation: [INF] <control>
+   - Acceptance authority: <operator/counsel/owner or none>
+   - Decision evidence: <bus receipt / signed note / issue comment or none>
 
 ## Escalations
 
@@ -83,6 +92,6 @@ Rationale:
 
 Required next controls:
 
-1. <control>
-2. <control>
-3. <control>
+1. [INF] <control>
+2. [INF] <control>
+3. [INF] <control>

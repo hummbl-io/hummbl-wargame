@@ -9,16 +9,22 @@ Target: <target>
 
 - Red next bypass: [INF] <plausible next bypass>
 - Blue next defense: [INF] <layered mitigation>
-- Residual: <needs mitigation / accepted / escalate>
+- Residual: <needs mitigation / accepted with explicit authority / escalate>
+- Acceptance authority: <operator/counsel/owner or none>
+- Operator rationale: <required if accepted; otherwise write none>
+- Decision evidence: <bus receipt / signed note / issue comment or none>
 
 ### P2: <residual title>
 
 - Red next bypass: [INF] <plausible next bypass>
 - Blue next defense: [INF] <layered mitigation>
-- Residual: <needs mitigation / accepted / escalate>
+- Residual: <needs mitigation / accepted with explicit authority / escalate>
+- Acceptance authority: <operator/counsel/owner or none>
+- Operator rationale: <required if accepted; otherwise write none>
+- Decision evidence: <bus receipt / signed note / issue comment or none>
 
 ## Round 3 Result
 
 - <N> residuals converged to concrete mitigations.
-- <N> residuals accepted with rationale.
+- <N> residuals accepted with explicit authority and evidence.
 - <N> residuals escalated for operator decision.

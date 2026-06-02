@@ -1,7 +1,7 @@
 # Wargame Round 1: Blue Team
 
 Date: 2026-06-02
-Target: AsteriaRx fictional launch plan.
+Target: DemoPeptideCo fictional launch plan.
 
 ## Summary
 
@@ -38,9 +38,9 @@ Round 1 blue inventory: 9 preventive, 5 detective, 4 corrective, 3 compensating,
 
 ### Compensating Controls
 
-1. [OBS] The simulation clearly labels itself fictional and non-advice (`README.md:3-10`).
+1. [OBS] The simulation clearly labels itself fictional and non-advice (`README.md:section Use Limits`).
 2. [OBS] Revised positioning includes explicit compounded-drug and generic-equivalent disclaimers (`08_CLAIMS_AUDIT.md:20-22`).
-3. [OBS] Corrected strategy is provider-first and quality-led rather than DTC peptide catalog (`README.md:30-32`).
+3. [OBS] Corrected strategy is provider-first and quality-led rather than DTC peptide catalog (`10_EXECUTIVE_BRIEF.md:7-13`).
 
 ### Cultural / Doctrinal Controls
 

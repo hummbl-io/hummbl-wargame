@@ -26,11 +26,12 @@ Invoke the wargame skill via the skill system:
 
 ## Wargame Process
 
-The wargame skill implements a three-round security exercise:
+The wargame skill implements an independent red/blue opening followed by purple reconciliation:
 
-1. **Round 1 (Red)**: Adversarial testing for agent systems
-2. **Round 2 (Blue)**: Defensive analysis and control identification  
-3. **Round 3 (Purple)**: Synthesis of attack/defense findings with residual risk assessment
+1. **Round 0 (Scope)**: target, threat model, round budget, and success criteria.
+2. **Round 1 (Red + Blue)**: red attack inventory and independent blue control inventory. Blue must not read or rely on the red findings before completing its inventory.
+3. **Round 2 (Purple)**: attack/defense/bypass reconciliation and residual-risk classification.
+4. **Round 3+ (Iteration)**: residual bypass/defense iteration until mitigation, explicit acceptance, or escalation.
 
 ## Templates
 
@@ -45,7 +46,7 @@ Use the templates in `templates/wargame/` when running a new exercise:
 
 ## Examples
 
-`examples/asteriarx-peptide-compounding/` contains a fictional regulated-market startup exercise. It demonstrates how to apply the wargame process to a business launch plan where the attack surface is regulatory, operational, claims, channel, and supply-chain risk rather than only software security.
+`examples/demo-peptide-compounding/` contains a fictional regulated-market startup exercise. It demonstrates how to apply the wargame process to a business launch plan where the attack surface is regulatory, operational, claims, channel, and supply-chain risk rather than only software security.
 
 ## Anvil Gitea Verification
 
