@@ -1,4 +1,4 @@
-﻿# Client Package Index
+# Client Package Index
 
 ## Send Externally Only After Review
 

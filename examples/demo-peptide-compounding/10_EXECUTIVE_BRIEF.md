@@ -1,4 +1,4 @@
-﻿# Executive Brief: DemoPeptideCo Simulation
+# Executive Brief: DemoPeptideCo Simulation
 
 ## Bottom Line
 

@@ -1,4 +1,4 @@
-﻿# Operating Cadence
+# Operating Cadence
 
 ## Weekly
 

@@ -7,6 +7,12 @@ Target: DemoPeptideCo fictional launch plan.
 
 Round 1 blue inventory: 9 preventive, 5 detective, 4 corrective, 3 compensating, 2 cultural/doctrinal controls.
 
+## Independence Declaration
+
+- [VERIFIED] Blue inventory was completed before reading Round 1 red findings in this reconstructed simulation.
+- [OBS] Source surfaces reviewed independently: `04_PHARMACY_DILIGENCE_SIMULATION.md`, `06_PRODUCT_TRAFFIC_LIGHT_MATRIX.md`, `08_CLAIMS_AUDIT.md`, `10_EXECUTIVE_BRIEF.md`, `11_LEGAL_CLINICAL_REVIEW_GATE.md`.
+- [GAP] This is a fictional example, so the independence proof is embedded in the artifact rather than a live process log.
+
 ## Existing Controls Inventory
 
 ### Preventive Controls

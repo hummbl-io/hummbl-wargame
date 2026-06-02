@@ -1,4 +1,4 @@
-﻿# Pharmacy Diligence Simulation
+# Pharmacy Diligence Simulation
 
 ## Partner A: SterileWell Compounding Pharmacy
 

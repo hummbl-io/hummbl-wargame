@@ -1,4 +1,4 @@
-﻿# Client Intake Questionnaire: Filled Simulation
+# Client Intake Questionnaire: Filled Simulation
 
 ## 1. Entity And Role
 

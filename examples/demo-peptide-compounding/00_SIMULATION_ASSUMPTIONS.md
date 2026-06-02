@@ -1,4 +1,4 @@
-﻿# Simulation Assumptions
+# Simulation Assumptions
 
 ## Company
 
@@ -7,8 +7,8 @@ Name: DemoPeptideCo Health
 Entity model:
 
 - DemoPeptideCo Health, Inc.: Delaware C-corp; owns brand, website, software, care navigation operations.
-- Asteria Administrative Services LLC: proposed MSO.
-- Asteria Medical Group P.A.: not yet formed; planned professional entity.
+- DemoPeptideCo Administrative Services LLC: proposed MSO.
+- DemoPeptideCo Medical Group P.A.: not yet formed; planned professional entity.
 - Partner pharmacies: not owned by DemoPeptideCo.
 
 ## Planned Offering

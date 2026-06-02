@@ -1,4 +1,4 @@
-﻿state,channel,status,reason,next_action
+state,channel,status,reason,next_action
 TX,telehealth patient funnel,conditional,Prescriber and pharmacy license verification needed,Legal/state review
 TX,provider portal,conditional,Provider agreements and pharmacy state coverage needed,Build provider workflow after counsel
 TX,med-spa affiliate,hold,Scope/supervision/claims controls not ready,Phase 2 only

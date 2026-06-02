@@ -1,4 +1,4 @@
-﻿# 30 / 60 / 90 Execution Plan: DemoPeptideCo
+# 30 / 60 / 90 Execution Plan: DemoPeptideCo
 
 ## Days 0-30: Stabilize
 

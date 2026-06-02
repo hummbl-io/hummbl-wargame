@@ -1,4 +1,4 @@
-﻿# Current-State Inventory
+# Current-State Inventory
 
 ## Business Model
 

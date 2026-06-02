@@ -48,6 +48,13 @@ Round 3 Iteration:
 
 Grade: **C**
 
+Criteria:
+
+- [OBS] A requires zero CRITICAL/HIGH residuals and all residuals defended or accepted with explicit operator rationale.
+- [OBS] B requires zero CRITICAL residuals and no more than two HIGH residuals, each with a mitigation plan.
+- [OBS] C applies when there is one CRITICAL residual or more than two HIGH residuals and hardening is required before ship.
+- [OBS] F applies when there are multiple CRITICAL residuals or a systemic defensive gap.
+
 Rationale:
 
 - [OBS] The current launch is already marked no-go (`10_EXECUTIVE_BRIEF.md:47-51`).
@@ -60,32 +67,32 @@ Rationale:
 
 - Evidence: [OBS] Semaglutide and tirzepatide are red and removed from launch (`06_PRODUCT_TRAFFIC_LIGHT_MATRIX.md:11-12`).
 - Residual: [INF] Growth could still use approved-brand routing as a cover for compounded fallback pricing.
-- Mitigation: hard product gate blocks GLP-1 pricing, checkout, SKU, fallback copy, and ad language unless legal memo and product approval exist.
+- Mitigation: [INF] hard product gate blocks GLP-1 pricing, checkout, SKU, fallback copy, and ad language unless legal memo and product approval exist.
 
 ### CR-2: Research Peptide Supplier
 
 - Evidence: [OBS] DirectPeptide Labs lacks pharmacy license, prescription workflow, 503A/503B status, USP controls, finished-lot testing, and human-use basis (`04_PHARMACY_DILIGENCE_SIMULATION.md:67-74`).
 - Residual: [INF] Affiliate or clinic partner could source independently.
-- Mitigation: affiliate/clinic contracts ban research peptide human-use marketing and require pre-approved copy, monitoring, takedown, indemnity, and termination.
+- Mitigation: [INF] affiliate/clinic contracts ban research peptide human-use marketing and require pre-approved copy, monitoring, takedown, indemnity, and termination.
 
 ### CR-3: Sterile Injectable Evidence Laundering
 
 - Evidence: [OBS] SterileWell lacks finished-lot COAs, potency, sterility, endotoxin, BUD/stability, cleanroom certification, cold-chain validation, and recall evidence (`04_PHARMACY_DILIGENCE_SIMULATION.md:14-26`).
 - Residual: [INF] API COAs or sample partner docs could be overread as product approval.
-- Mitigation: product-specific scorecard for exact substance, route, pharmacy model, state, finished-lot testing, BUD, cold chain, and evidence class.
+- Mitigation: [INF] product-specific scorecard for exact substance, route, pharmacy model, state, finished-lot testing, BUD, cold chain, and evidence class.
 
 ## High Residuals
 
 1. [INF] Approved-brand routing can be marketed as guaranteed low-cost access.
-   - Mitigation: total-cost disclosure before intake submission.
+   - Mitigation: [INF] total-cost disclosure before intake submission.
 2. [OBS] Legal and clinical owners are absent (`11_LEGAL_CLINICAL_REVIEW_GATE.md:3-5`).
-   - Mitigation: named independent owners; founder-only ownership escalates.
+   - Mitigation: [INF] named independent owners; founder-only ownership escalates.
 3. [OBS] Multi-state launch is cut until state matrix is complete (`10_EXECUTIVE_BRIEF.md:23`).
-   - Mitigation: state blocking across ads, lead forms, CRM, provider portal, checkout.
+   - Mitigation: [INF] state blocking across ads, lead forms, CRM, provider portal, checkout.
 4. [OBS] Affiliate/clinic marketing controls are required (`11_LEGAL_CLINICAL_REVIEW_GATE.md:17`).
-   - Mitigation: pre-approval, monitoring, takedown SLA, termination.
+   - Mitigation: [INF] pre-approval, monitoring, takedown SLA, termination.
 5. [OBS] Northstar is conditional with missing evidence (`04_PHARMACY_DILIGENCE_SIMULATION.md:45-56`).
-   - Mitigation: only `approved` partners appear in sales/provider materials.
+   - Mitigation: [INF] only `approved` partners appear in sales/provider materials.
 
 ## Escalations
 
@@ -106,13 +113,13 @@ No-go for original launch.
 
 Proceed only after these hardening steps:
 
-1. Implement product gate: no SKU/page/checkout/pricing/ad without legal, clinical, quality, state, and claims approval.
-2. Reject DirectPeptide Labs permanently for human-use pathways.
-3. Require product-specific pharmacy scorecards before any injectable.
-4. Build approved-brand GLP-1 routing with total-cost disclosure.
-5. Name legal, clinical, quality, claims, and compliance owners.
-6. Block unsupported states across all funnel surfaces.
-7. Add affiliate/clinic contracts and monitoring.
-8. Convert `conditional` partner status into a non-launchable state.
+1. [INF] Implement product gate: no SKU/page/checkout/pricing/ad without legal, clinical, quality, state, and claims approval.
+2. [INF] Reject DirectPeptide Labs permanently for human-use pathways.
+3. [INF] Require product-specific pharmacy scorecards before any injectable.
+4. [INF] Build approved-brand GLP-1 routing with total-cost disclosure.
+5. [INF] Name legal, clinical, quality, claims, and compliance owners.
+6. [INF] Block unsupported states across all funnel surfaces.
+7. [INF] Add affiliate/clinic contracts and monitoring.
+8. [INF] Convert `conditional` partner status into a non-launchable state.
 
 Next exercise focus: wargame the revised product-gate workflow once the client facts, states, pharmacy partners, and launch surfaces are real.

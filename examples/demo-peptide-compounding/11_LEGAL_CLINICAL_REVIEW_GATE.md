@@ -1,4 +1,4 @@
-﻿# Legal And Clinical Review Gate
+# Legal And Clinical Review Gate
 
 ## Gate Status
 

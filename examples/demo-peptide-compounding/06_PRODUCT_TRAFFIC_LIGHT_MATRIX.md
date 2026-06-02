@@ -1,4 +1,4 @@
-﻿# Product Traffic-Light Matrix
+# Product Traffic-Light Matrix
 
 ## Launch Rule
 

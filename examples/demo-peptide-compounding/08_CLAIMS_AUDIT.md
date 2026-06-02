@@ -1,4 +1,4 @@
-﻿# Claims Audit
+# Claims Audit
 
 ## Verdict
 

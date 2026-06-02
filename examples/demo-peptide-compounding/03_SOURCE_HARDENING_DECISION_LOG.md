@@ -1,4 +1,4 @@
-﻿# Source Hardening Decision Log
+# Source Hardening Decision Log
 
 ## Source Spine Applied
 
