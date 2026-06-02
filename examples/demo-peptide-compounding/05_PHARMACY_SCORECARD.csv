@@ -1,0 +1,30 @@
+partner,criterion,score_0_5,status,notes
+SterileWell,Resident pharmacy license current,3,partial,TX/FL licenses supplied but not independently refreshed
+SterileWell,Nonresident permits cover served states,1,hold,No full state matrix
+SterileWell,503A/503B model clear,3,partial,Claims 503A only
+SterileWell,Patient-specific Rx controls,1,hold,SOP missing
+SterileWell,USP 797 sterile evidence,0,hold,Cleanroom/certification missing
+SterileWell,Finished-lot COA,0,hold,API COA only
+SterileWell,Potency testing,0,hold,Not supplied
+SterileWell,Sterility/endotoxin testing,0,hold,Not supplied
+SterileWell,BUD/stability support,0,hold,Not supplied
+SterileWell,Cold-chain validation,0,hold,Not supplied
+SterileWell,Enforcement history,1,hold,Not checked
+SterileWell,Overall,,HOLD,Do not approve for injectables
+Northstar,Resident pharmacy/license status,3,partial,503B registration claim needs fresh FDA check
+Northstar,State shipping matrix,1,hold,Not supplied
+Northstar,503B model clear,4,conditional,Claimed outsourcing model
+Northstar,USP/cGMP sterile evidence,4,conditional,Cleanroom evidence supplied
+Northstar,Finished-lot COA,4,conditional,Examples supplied for NAD/glutathione
+Northstar,Potency testing,4,conditional,Examples supplied
+Northstar,Sterility/endotoxin testing,4,conditional,Examples supplied
+Northstar,BUD/stability support,3,conditional,Partial support
+Northstar,Cold-chain validation,4,conditional,SOP supplied
+Northstar,Enforcement history,2,conditional,2024 Form 483 requires legal/quality review
+Northstar,Overall,,CONDITIONAL,Narrow non-GLP use only after review
+DirectPeptide Labs,Pharmacy license,0,reject,None
+DirectPeptide Labs,503A/503B model,0,reject,None
+DirectPeptide Labs,Human-use prescription controls,0,reject,None
+DirectPeptide Labs,USP sterile evidence,0,reject,None
+DirectPeptide Labs,Product scope,0,reject,Research peptides and watchlist substances
+DirectPeptide Labs,Overall,,REJECT,Do not use
