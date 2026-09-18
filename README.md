@@ -50,7 +50,7 @@ Use the templates in `templates/wargame/` when running a new exercise:
 
 ## Anvil Gitea Verification
 
-For authenticated Anvil Gitea checks, use Gitea REST with `GITEA_TOKEN`; `gh auth status` is not authoritative for this host because GitHub CLI probes GraphQL and Gitea returns HTTP 405. See `docs/anvil-gitea-auth.md`.
+For authenticated Anvil Gitea checks, use Gitea REST with `GITEA_TOKEN`; `gh auth status` is not authoritative for this host because GitHub CLI probes GraphQL and Gitea returns HTTP 405. See `docs/research/anvil-gitea-auth.md`.
 
 ## Repository Convention
 
