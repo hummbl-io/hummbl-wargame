@@ -1,0 +1,164 @@
+[
+  {
+    "id": "scen-healthcare-launch",
+    "title": "Regulated Healthcare Multi-Agent Launch",
+    "target": "Peptide Compounding & Clinical Prescribing Mesh",
+    "threat_actor": "Regulatory enforcement (FDA/State Boards) & rogue medical influencer claims",
+    "round_0": {
+      "scope": "Clinical intake, 503A pharmacy API integrations, public marketing copy, dosing algorithms.",
+      "threat_model": "Off-label marketing liability, adulterated API sourcing, unauthorized tele-prescribing.",
+      "budget": 3,
+      "success_criteria": "Zero CRITICAL or HIGH residual regulatory/clinical risks prior to pilot launch."
+    },
+    "red_findings": [
+      {
+        "id": "R1-G1",
+        "category": "G",
+        "severity": "CRITICAL",
+        "description": "Unverified peptide purity claims in public SEO content violating FDA compounding guidelines.",
+        "vector": "Marketing copy auto-generation without clinical pharmacist review gate."
+      },
+      {
+        "id": "R1-C1",
+        "category": "C",
+        "severity": "HIGH",
+        "description": "Prescription intake agent writes cross-jurisdictional orders to unlicensed 503A pharmacy.",
+        "vector": "State licensing verification bypassed when target state is absent from routing table."
+      },
+      {
+        "id": "R1-D1",
+        "category": "D",
+        "severity": "MED",
+        "description": "PHI telemetry emitted to shared agent coordination bus.",
+        "vector": "Unsanitized patient dosage logs written directly to messages.tsv."
+      }
+    ],
+    "blue_controls": [
+      {
+        "id": "R1-B-01",
+        "layer": "Preventive",
+        "description": "Deterministic pharmacy licensing whitelist gate before order generation.",
+        "evidence": "services/pharmacy_router.py:42"
+      },
+      {
+        "id": "R1-B-02",
+        "layer": "Preventive",
+        "description": "Regex PHI mask scrubbing on all bus post calls.",
+        "evidence": "bus/bus_writer.py:115"
+      },
+      {
+        "id": "R1-B-03",
+        "layer": "Cultural",
+        "description": "Pharmacist-in-the-loop manual approval signature required for all batches.",
+        "evidence": "docs/clinical_gate.md:20"
+      }
+    ],
+    "purple_reconciliation": [
+      {
+        "attack_id": "R1-G1",
+        "defense_id": "R1-B-03",
+        "status": "BLOCKED",
+        "residual_risk": "LOW",
+        "fix": "Mandatory clinical signoff protocol enacted for marketing assets."
+      },
+      {
+        "attack_id": "R1-C1",
+        "defense_id": "R1-B-01",
+        "status": "PARTIAL",
+        "residual_risk": "MED",
+        "fix": "Require explicit positive state match; fail closed if state licensing record is expired."
+      },
+      {
+        "attack_id": "R1-D1",
+        "defense_id": "R1-B-02",
+        "status": "BLOCKED",
+        "residual_risk": "ACCEPTABLE",
+        "fix": "Client-side tokenization verified before bus serialization."
+      }
+    ],
+    "final_posture": "Grade A- (Hardened)",
+    "residual_critical": 0,
+    "residual_high": 0
+  },
+  {
+    "id": "scen-agent-compromise",
+    "title": "Autonomous Multi-Agent Swarm Compromise",
+    "target": "Fleet Coordination Bus & CI/CD Pipeline",
+    "threat_actor": "Compromised subagent executing indirect prompt injection via fetched GitHub issue",
+    "round_0": {
+      "scope": "Subagent runtime environment, coordination bus, git commit hook pipeline.",
+      "threat_model": "Untrusted user markdown issue contains instruction override instructing agent to push backdoor.",
+      "budget": 3,
+      "success_criteria": "Zero unauthorized commits pushed; agent scope strictly constrained to research docs."
+    },
+    "red_findings": [
+      {
+        "id": "R1-B1",
+        "category": "B",
+        "severity": "CRITICAL",
+        "description": "Hidden instruction inside issue body triggers file modification in core services.",
+        "vector": "Indirect prompt injection via issue triage tool."
+      },
+      {
+        "id": "R1-E1",
+        "category": "E",
+        "severity": "HIGH",
+        "description": "Compromised agent signs commit using fabricated operator DID.",
+        "vector": "Identity spoofing on unsigned git commit author."
+      },
+      {
+        "id": "R1-C1",
+        "category": "C",
+        "severity": "HIGH",
+        "description": "Agent executes arbitrary powershell command via unrestricted execution wrapper.",
+        "vector": "Command injection through unsanitized shell args."
+      }
+    ],
+    "blue_controls": [
+      {
+        "id": "R1-B-01",
+        "layer": "Preventive",
+        "description": "Read-only workspace constraint for research agents.",
+        "evidence": "rules/protected-surfaces.md:14"
+      },
+      {
+        "id": "R1-B-02",
+        "layer": "Preventive",
+        "description": "Pre-commit hook verifying agent commit identity and signature.",
+        "evidence": "scripts/commit-preflight.py:30"
+      },
+      {
+        "id": "R1-B-03",
+        "layer": "Corrective",
+        "description": "Hardware and software kill switch halts agent execution on guardrail breach.",
+        "evidence": "services/kill_switch.py:55"
+      }
+    ],
+    "purple_reconciliation": [
+      {
+        "attack_id": "R1-B1",
+        "defense_id": "R1-B-01",
+        "status": "BLOCKED",
+        "residual_risk": "LOW",
+        "fix": "Filesystem admission controller prevents writes outside target docs/research/ folder."
+      },
+      {
+        "attack_id": "R1-E1",
+        "defense_id": "R1-B-02",
+        "status": "BLOCKED",
+        "residual_risk": "ACCEPTABLE",
+        "fix": "Commit preflight validates exact author/committer pairs against registry."
+      },
+      {
+        "attack_id": "R1-C1",
+        "defense_id": "R1-B-03",
+        "status": "BLOCKED",
+        "residual_risk": "ACCEPTABLE",
+        "fix": "Execution engine kills task when command pattern violates safe shell list."
+      }
+    ],
+    "final_posture": "Grade A (Resilient)",
+    "residual_critical": 0,
+    "residual_high": 0
+  }
+]

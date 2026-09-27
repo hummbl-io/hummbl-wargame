@@ -1,0 +1,58 @@
+[
+  {
+    "layer": "Preventive",
+    "order": 1,
+    "description": "Hard boundary controls that stop attacks before execution.",
+    "controls": [
+      "Cryptographic admission gates",
+      "Filesystem jail sandboxing",
+      "Strict input schema validation",
+      "Static AST analysis",
+      "Zero-trust token scoping"
+    ]
+  },
+  {
+    "layer": "Detective",
+    "order": 2,
+    "description": "Continuous monitoring and forensic telemetry to identify active anomalies.",
+    "controls": [
+      "Append-only coordination bus audit trail",
+      "Gitleaks secret scanner",
+      "Entropy and drift monitors",
+      "Real-time circuit breaker tripwire probes"
+    ]
+  },
+  {
+    "layer": "Corrective",
+    "order": 3,
+    "description": "Rapid automated containment and recovery mechanisms.",
+    "controls": [
+      "Atomic kill switch engagement",
+      "Automated git commit revert",
+      "Session teardown and quarantine",
+      "Circuit breaker fallback routing"
+    ]
+  },
+  {
+    "layer": "Compensating",
+    "order": 4,
+    "description": "Secondary or auxiliary safeguards when primary controls fail.",
+    "controls": [
+      "Operator-in-the-loop manual approval gates",
+      "Strict rate limiting and spend budgets",
+      "Ephemeral throwaway sandboxes",
+      "Multi-model consensus cross-checking"
+    ]
+  },
+  {
+    "layer": "Cultural / Governance",
+    "order": 5,
+    "description": "Shared organizational norms, verification doctrine, and non-author reviews.",
+    "controls": [
+      "Mandatory Crab Protocol (Check, Reason, Act, Bus)",
+      "Cross-check non-author reviews",
+      "Epistemic stance groundings",
+      "Periodic red-blue-purple wargame exercises"
+    ]
+  }
+]

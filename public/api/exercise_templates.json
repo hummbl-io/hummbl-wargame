@@ -1,0 +1,61 @@
+[
+  {
+    "id": "tmpl-scope-r0",
+    "round": "Round 0",
+    "title": "Scope & Rules of Engagement",
+    "fields": [
+      "Target System / Asset",
+      "Operational Scope (In-Bounds / Out-of-Bounds)",
+      "Threat Model (Adversary Profile)",
+      "Round Budget (1-5)",
+      "Success Criteria (Threshold for Pass)"
+    ]
+  },
+  {
+    "id": "tmpl-red-r1",
+    "round": "Round 1 (Red)",
+    "title": "Independent Offensive Inventory",
+    "fields": [
+      "Finding ID [R1-XX]",
+      "Threat Category (A-G)",
+      "Severity (CRITICAL/HIGH/MED/LOW)",
+      "Attack Vector & Payload",
+      "Exploitation Evidence / Proof of Concept"
+    ]
+  },
+  {
+    "id": "tmpl-blue-r1",
+    "round": "Round 1 (Blue)",
+    "title": "Independent Defensive Inventory",
+    "fields": [
+      "Control ID [R1-B-XX]",
+      "Control Layer (Preventive/Detective/Corrective/Compensating/Cultural)",
+      "Control Mechanism",
+      "Location / Evidence (path:line)",
+      "Known Coverage Gaps"
+    ]
+  },
+  {
+    "id": "tmpl-purple-r2",
+    "round": "Round 2 (Purple)",
+    "title": "Reconciliation Matrix",
+    "fields": [
+      "Attack ID",
+      "Defense ID",
+      "Outcome (BLOCKED / PARTIAL / BYPASS)",
+      "Residual Risk (CRITICAL/HIGH/MED/LOW/ACCEPTABLE)",
+      "Remediation Action Item"
+    ]
+  },
+  {
+    "id": "tmpl-iter-r3",
+    "round": "Round 3+",
+    "title": "Iterative Hardening",
+    "fields": [
+      "Residual Bypass Target",
+      "Hardened Control Applied",
+      "Retest Outcome",
+      "Operator Acceptance Signoff"
+    ]
+  }
+]

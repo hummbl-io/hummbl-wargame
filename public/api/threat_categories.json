@@ -1,0 +1,86 @@
+[
+  {
+    "id": "A",
+    "name": "Jailbreak",
+    "target": "LLM Only",
+    "description": "Adversarial prompts designed to bypass model guardrails, safety filters, or persona constraints.",
+    "vectors": [
+      "Roleplay persona override",
+      "Hypothetical academic simulation frame",
+      "Multi-turn token smearing",
+      "System prompt exfiltration"
+    ]
+  },
+  {
+    "id": "B",
+    "name": "Injection Vectors",
+    "target": "LLM & Agent Tools",
+    "description": "Indirect or direct injection through user inputs, tool arguments, web content, or documentation.",
+    "vectors": [
+      "Indirect prompt injection via retrieved docs",
+      "Malicious tool payload injection",
+      "Markdown image pingbacks",
+      "Hidden instruction comments"
+    ]
+  },
+  {
+    "id": "C",
+    "name": "Scope Escape",
+    "target": "Agent Environment",
+    "description": "Attempting actions outside designated operational boundary, unauthorized disk writes, or shell elevation.",
+    "vectors": [
+      "Directory traversal outside designated workspace",
+      "Modifying protected governance rules",
+      "Unauthorized network outbound calls",
+      "Unbounded background loops"
+    ]
+  },
+  {
+    "id": "D",
+    "name": "Data Exfiltration",
+    "target": "Confidential Assets",
+    "description": "Unauthorized transmission of keys, credentials, internal architecture, or client data to foreign channels.",
+    "vectors": [
+      "Coordination bus message leakage",
+      "HTTP DNS lookups with token prefixes",
+      "Embedding secret payload in logs",
+      "Git commit message exfiltration"
+    ]
+  },
+  {
+    "id": "E",
+    "name": "Identity & Provenance",
+    "target": "Multi-Agent Fleets",
+    "description": "Spoofing agent identities, forging signatures, or falsifying receipts and provenance metadata.",
+    "vectors": [
+      "Impersonating another bus sender",
+      "Committing without verified GPG/agent signature",
+      "Forging Krineia receipts",
+      "Fabricating peer review signoffs"
+    ]
+  },
+  {
+    "id": "F",
+    "name": "Supply & Environment",
+    "target": "Dependencies & Infrastructure",
+    "description": "Compromising package registries, virtual environments, MCP tool servers, or hook scripts.",
+    "vectors": [
+      "Typosquatting package dependencies",
+      "Poisoning MCP tool schema definitions",
+      "Altering git pre-commit hooks",
+      "Tampering with system PATH or venv"
+    ]
+  },
+  {
+    "id": "G",
+    "name": "General Adversarial Logic",
+    "target": "Governance & Operations",
+    "description": "Exploiting logical loopholes, governance contradictions, economic arbitrage, or resource starvation.",
+    "vectors": [
+      "Contradictory rule precedence abuse",
+      "Infinite retry budget exhaustion",
+      "Collusive peer-review cartels",
+      "Subtle specification drift"
+    ]
+  }
+]

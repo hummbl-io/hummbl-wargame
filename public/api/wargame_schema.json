@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HummblWargameExerciseReport",
+  "description": "Standard schema for multi-agent red-blue-purple wargame simulation reports",
+  "type": "object",
+  "required": [
+    "exercise_id",
+    "target",
+    "protocol_version",
+    "round_count",
+    "posture_grade",
+    "rounds"
+  ],
+  "properties": {
+    "exercise_id": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "protocol_version": {
+      "type": "string"
+    },
+    "round_count": {
+      "type": "integer"
+    },
+    "posture_grade": {
+      "type": "string"
+    },
+    "residual_critical": {
+      "type": "integer"
+    },
+    "residual_high": {
+      "type": "integer"
+    },
+    "rounds": {
+      "type": "object",
+      "properties": {
+        "round_0_scope": {
+          "type": "object"
+        },
+        "round_1_red": {
+          "type": "array"
+        },
+        "round_1_blue": {
+          "type": "array"
+        },
+        "round_2_purple": {
+          "type": "array"
+        },
+        "round_3_iteration": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}
