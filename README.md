@@ -48,9 +48,11 @@ Use the templates in `templates/wargame/` when running a new exercise:
 
 `examples/demo-peptide-compounding/` contains a fictional regulated-market startup exercise. It demonstrates how to apply the wargame process to a business launch plan where the attack surface is regulatory, operational, claims, channel, and supply-chain risk rather than only software security.
 
-## Anvil Gitea Verification
+## Anvil Gitea Verification (historical — Gitea retired)
 
-For authenticated Anvil Gitea checks, use Gitea REST with `GITEA_TOKEN`; `gh auth status` is not authoritative for this host because GitHub CLI probes GraphQL and Gitea returns HTTP 405. See `docs/research/anvil-gitea-auth.md`.
+Gitea was retired fleet-wide (SF-023); this repo now lives on GitHub and `gh` is authoritative. The notes below are kept for historical reference only. See `docs/research/anvil-gitea-auth.md`.
+
+For authenticated Anvil Gitea checks, use Gitea REST with `GITEA_TOKEN`; `gh auth status` is not authoritative for this host because GitHub CLI probes GraphQL and Gitea returns HTTP 405.
 
 ## Repository Convention
 
