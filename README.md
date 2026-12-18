@@ -58,4 +58,4 @@ This repository follows the HUMMBL naming convention: `HUMMBL/hummbl-<name>` (ke
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Dual-licensed under MIT OR Apache-2.0 — see [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT), and [LICENSE-APACHE](LICENSE-APACHE).
