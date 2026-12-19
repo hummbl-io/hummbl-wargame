@@ -11,7 +11,7 @@
 
 - **Class:** skill
 - **Visibility:** private
-- **License:** Apache-2.0
+- **License:** MIT OR Apache-2.0
 
 ## 2. Scope
 
@@ -22,7 +22,7 @@ This constitution operates under the HUMMBL Repo Standard. This constitution may
 1. **Independent red/blue opening.** Blue must not read or rely on red findings before completing its inventory.
 2. **Purple reconciliation.** Purple synthesis happens only after independent red and blue phases.
 3. **Structured rounds.** Round 0 (scope), Round 1 (red+blue), Round 2 (purple), Round 3+ (iteration).
-4. **Apache-2.0 license.** The license is Apache-2.0, unchanged.
+4. **Dual license.** The license is MIT OR Apache-2.0 per fleet standing fact SF-036 (operator-ratified); this invariant is amended accordingly.
 5. **Receipt integrity.** Any KRINEIA chain is append-only and SHA-256-chained.
 
 ## 4. Normative files
